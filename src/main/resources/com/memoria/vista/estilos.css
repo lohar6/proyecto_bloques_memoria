@@ -1,0 +1,208 @@
+/* Estilos de la vista "Bloques de memoria" */
+
+.root-container {
+    -fx-background-color: linear-gradient(to bottom, #FBF8FA, #F2ECEF);
+    -fx-font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+}
+
+.titulo {
+    -fx-font-size: 30px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #8B1538;
+}
+
+.controles {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 14px;
+    -fx-padding: 12px 18px 12px 18px;
+    -fx-effect: dropshadow(gaussian, rgba(80, 30, 50, 0.10), 10, 0, 0, 3);
+}
+
+.label-nivel {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #4A3B42;
+}
+
+.combo-nivel {
+    -fx-background-radius: 8px;
+    -fx-font-size: 14px;
+}
+
+.combo-nivel .list-cell {
+    -fx-text-fill: #3D2E35;
+}
+
+/* Botones generales */
+.boton {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 8px;
+    -fx-border-color: #D9CDD3;
+    -fx-border-radius: 8px;
+    -fx-border-width: 1px;
+    -fx-text-fill: #3D2E35;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-padding: 9px 18px 9px 18px;
+    -fx-cursor: hand;
+}
+
+.boton:hover {
+    -fx-background-color: #F7F0F3;
+    -fx-border-color: #C4B3BC;
+}
+
+.boton:pressed {
+    -fx-background-color: #EFE4E9;
+}
+
+.boton:disabled {
+    -fx-opacity: 0.45;
+    -fx-cursor: default;
+}
+
+/* Boton principal (vinotinto) */
+.boton-principal {
+    -fx-background-color: #8B1538;
+    -fx-border-color: #8B1538;
+    -fx-text-fill: #FFFFFF;
+}
+
+.boton-principal:hover {
+    -fx-background-color: #A31D46;
+    -fx-border-color: #A31D46;
+}
+
+.boton-principal:pressed {
+    -fx-background-color: #6F102D;
+    -fx-border-color: #6F102D;
+}
+
+.boton-principal:disabled {
+    -fx-opacity: 0.45;
+}
+
+/* Franja de resumen */
+.resumen {
+    -fx-background-color: #FCE8EE;
+    -fx-background-radius: 10px;
+    -fx-border-color: #F3C6D4;
+    -fx-border-radius: 10px;
+    -fx-border-width: 1px;
+    -fx-padding: 10px 18px 10px 18px;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #5C1230;
+}
+
+/* Mensajes del turno */
+.mensaje {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #4A3B42;
+    -fx-min-height: 24px;
+}
+
+.mensaje-error {
+    -fx-text-fill: #A61B29;
+}
+
+/* Tablero */
+.tablero {
+    -fx-padding: 10px;
+}
+
+/* Bloques */
+.bloque {
+    -fx-min-width: 92px;
+    -fx-min-height: 92px;
+    -fx-pref-width: 92px;
+    -fx-pref-height: 92px;
+    -fx-max-width: 92px;
+    -fx-max-height: 92px;
+    -fx-padding: 0px;
+    -fx-alignment: center;
+    -fx-background-radius: 14px;
+    -fx-border-radius: 14px;
+    -fx-border-width: 2px;
+    -fx-font-size: 34px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(80, 30, 50, 0.12), 8, 0, 0, 3);
+}
+
+/* Estado OCULTO: signo de interrogacion sobre lavanda muy claro */
+.bloque-oculto {
+    -fx-background-color: #F4F1F4;
+    -fx-border-color: #DDD5DB;
+    -fx-text-fill: #8E7F88;
+}
+
+.bloque-oculto:hover {
+    -fx-background-color: #ECE6EB;
+    -fx-border-color: #C9B8C2;
+}
+
+/* Estado VOLTEADO: simbolo visible sobre rosado claro con borde vinotinto */
+.bloque-volteado {
+    -fx-background-color: #FCE8EE;
+    -fx-border-color: #8B1538;
+    -fx-text-fill: #8B1538;
+}
+
+/* Estado EMPAREJADO: simbolo con marca de verificacion sobre verde menta claro */
+.bloque-emparejado {
+    -fx-background-color: #E6F4EA;
+    -fx-border-color: #8CC79A;
+    -fx-text-fill: #2E7D32;
+    -fx-cursor: default;
+}
+
+.bloque-simbolo {
+    -fx-font-size: 34px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2E7D32;
+}
+
+.bloque-check {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #FFFFFF;
+    -fx-background-color: #2E7D32;
+    -fx-background-radius: 999px;
+    -fx-padding: 2px 6px 2px 6px;
+}
+
+/* Leyenda inferior */
+.leyenda {
+    -fx-padding: 4px 0px 0px 0px;
+}
+
+.leyenda-oculto,
+.leyenda-volteado,
+.leyenda-emparejado {
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-padding: 6px 14px 6px 14px;
+    -fx-background-radius: 8px;
+    -fx-border-radius: 8px;
+    -fx-border-width: 1px;
+}
+
+.leyenda-oculto {
+    -fx-background-color: #F4F1F4;
+    -fx-border-color: #DDD5DB;
+    -fx-text-fill: #6F6269;
+}
+
+.leyenda-volteado {
+    -fx-background-color: #FCE8EE;
+    -fx-border-color: #8B1538;
+    -fx-text-fill: #8B1538;
+}
+
+.leyenda-emparejado {
+    -fx-background-color: #E6F4EA;
+    -fx-border-color: #8CC79A;
+    -fx-text-fill: #2E7D32;
+}
